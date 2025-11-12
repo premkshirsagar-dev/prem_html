@@ -1,0 +1,44 @@
+*{
+    color: rgb(151, 29, 29); 
+     /* this is the universal */
+}
+#headingh1{
+    color: green;
+    /* this is the id selecator */
+}
+#headingh2{
+    color: rgb(157, 109, 62);
+}
+/* p{
+   
+    /* this is the element selecator */
+    /* this is the element selecator */
+
+.info{
+    color: rgb(70, 35, 102);
+    /* this is the class selector , this is helps to selects the multiple element in 
+    html page and prefrom same thing */
+
+}
+
+#box1{
+    background-color: rgb(171, 168, 191);
+}
+
+
+.button{
+    background-color: rgb(139, 61, 116);
+}
+
+h1{
+    text-align: center;
+}
+a{
+    text-decoration: none;
+}
+p{
+     color:rgb(15, 8, 22);
+        background-color: rgb(136, 86, 94);
+    height: 20px;
+    width: 236px;
+}

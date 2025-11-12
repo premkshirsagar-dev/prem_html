@@ -1,0 +1,57 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family:sans-serif;
+}
+
+body{
+    background-color: #2f2f2f;
+}
+.nav-bar{
+    width: 100vw;
+    height: 60px;
+    background-color: rgb(28, 38, 56);
+    display: flex;
+    color: #fff;
+    /* flex-direction: row; */
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-bar ul{
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    gap :20px;
+
+
+}
+
+.nav-bar a{
+    color: white;
+    text-decoration: none;
+    margin-left: 60px;
+}
+.nav-logo{
+    font-size: larger;
+    font-weight: 700;
+}
+.hamburgar{
+    display: inline-block;
+    cursor: pointer;
+}
+@media (max-width :768px){
+    
+    .nav-link{
+        /* background-color: red; */
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+         margin-left: 0px;
+        border-color: #333;
+        width: 100%;
+        padding: 1rem;
+    }
+       
+}

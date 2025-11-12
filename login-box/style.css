@@ -1,0 +1,115 @@
+*{
+ margin: 0;
+ padding:0;
+ box-sizing: border-box;   
+  font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #dfdfdf;
+    flex-shrink: 0;
+}
+
+.login-box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 480px;
+    margin:50rem auto;
+    width: 100vw;
+    /* flex-shrink: 1; */
+
+}
+.login-header{
+     text-align: center;
+     margin: 20px 0 40px 0;
+     font-weight: 600;
+}
+
+.input-filed{
+    height:40px;
+    width: 250px;
+    padding-left: 20px;
+    font-size: 15px;
+    margin-bottom: 10px;
+    border-radius: 30px;
+    border: none;
+    /*  this is for making more good */
+    box-shadow:0px 5px 10px 1px rgb(0,0,0,0.4);
+    display: flex;
+
+    
+}
+::placeholder{
+    font-weight: 700;
+    color: #222;
+}
+.input-filed:focus{
+    width: 105%;
+
+}
+.forget{
+    display: flex;
+    justify-content: space-between;
+}
+.forget section{
+    display: flex;
+    /* align-items: center; */
+    margin-bottom: 40px;
+    font-size: 14px;
+    color: #555;
+    text-decoration: none;
+
+}
+section a{
+    text-decoration: none;
+    color: #555;
+}
+#one{
+    font-size: 15px;
+}
+.input-submit{
+    position: relative;
+}
+.submit-button{
+    text-align: center;
+height: 40px;
+width: 250px;
+border-radius: 30px;
+border: none;
+background-color: black;
+
+/*  this also the additional think */
+cursor: pointer;
+transition: .3s;
+}
+.input-submit lable{
+    position:relative;
+    right: 150px;
+    bottom:16px;
+    color: aliceblue;
+    
+}
+.sign-up{
+    display: flex;
+    justify-content: center;
+    /* align-items: center */
+    font-size: 10px;
+    text-align: center;
+    padding-top: 13px;
+    margin-left: 35px;
+
+}
+.sign-up p{
+    margin-left: -100px;
+}
+.sign-up a{
+   margin-left: 10px;
+   color: black;
+   font-weight: 600;
+   text-decoration: none;
+}
